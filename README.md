@@ -1,4 +1,4 @@
-# BMAD-MIRA-AGENT-Documentation-
+# BMAD-MIRA-AGENT-Documentation
 
 # Diagram Converter Agent - Cross-Platform Usage Guide
 
